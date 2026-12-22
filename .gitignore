@@ -1,0 +1,7 @@
+# KiCad leftovers
+_restore_backup_*/
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+fp-info-cache
+~*.lck
