@@ -2,7 +2,7 @@
 
 A portable four-channel oscilloscope for signals up to 1 MHz. A dsPIC33AK512MPS506 does the sampling and an ESP32-S3 runs the display.
 
-Designed by Willow V. Pichardo and Madelyn Scott for Printed Circuit Board Design II at the University of Connecticut.
+Designed by Willow V. Pichardo and Madelyn Scott.
 
 **[Full write-up](https://willowpichardo.com/project-oscilloscope.html)**: how each stage works, plus renders and layout pictures from every step.
 
