@@ -7712,7 +7712,7 @@
 			(uuid "5be33660-51d4-4bc1-89ec-02f146c5b708")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0435")
 					(unit 1)
@@ -7803,7 +7803,7 @@
 			(uuid "2742fad5-e16e-49ec-a7d6-30ec65fe890b")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0401")
 					(unit 1)
@@ -7918,7 +7918,7 @@
 			(uuid "a11a864e-3146-49eb-b505-6e9de75a8ca3")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C418")
 					(unit 1)
@@ -8009,7 +8009,7 @@
 			(uuid "2e216d51-137a-4192-ab78-448dfb4f0733")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0410")
 					(unit 1)
@@ -8125,7 +8125,7 @@
 			(uuid "f8eb72f2-70e3-4b74-9841-f8c8c11bfa56")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C411")
 					(unit 1)
@@ -8241,7 +8241,7 @@
 			(uuid "5ec75505-34ba-426b-99c9-c871c2f3bd5b")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R410")
 					(unit 1)
@@ -8357,7 +8357,7 @@
 			(uuid "447a263d-edb6-442e-8fd9-3a1fdfea58cd")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C420")
 					(unit 1)
@@ -8473,7 +8473,7 @@
 			(uuid "c96dfbc4-6b87-44ae-b595-60cf6abf2b1a")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R413")
 					(unit 1)
@@ -8589,7 +8589,7 @@
 			(uuid "df727075-7712-4a14-b78b-34c08f466f5c")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C424")
 					(unit 1)
@@ -8681,7 +8681,7 @@
 			(uuid "b514eaad-2c7c-44fe-a6be-0ac4436769c0")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0439")
 					(unit 1)
@@ -8793,7 +8793,7 @@
 			(uuid "e51ca8ed-8983-48fa-87cf-81ee46f301a2")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "TP402")
 					(unit 1)
@@ -8909,7 +8909,7 @@
 			(uuid "320c6539-2b40-4fed-a5fa-4eb4772466f8")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R404")
 					(unit 1)
@@ -9023,7 +9023,7 @@
 			(uuid "a5fbe9c2-bd1f-4570-a03f-e1623fa1aaa5")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C401")
 					(unit 1)
@@ -9139,7 +9139,7 @@
 			(uuid "579f8de3-80a1-46ed-aac5-d1f6e4351b31")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C415")
 					(unit 1)
@@ -9255,7 +9255,7 @@
 			(uuid "54d1baa9-ebde-4542-9858-a16ccbc50e76")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R414")
 					(unit 1)
@@ -9371,7 +9371,7 @@
 			(uuid "23c47b82-0db2-4e74-bfa6-4e2eb1b39ffa")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R417")
 					(unit 1)
@@ -9485,7 +9485,7 @@
 			(uuid "36430bb0-99cf-4786-b39b-b831cbd05fd9")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C423")
 					(unit 1)
@@ -9574,7 +9574,7 @@
 			(uuid "832686a8-7d66-484b-bb73-35fcaaf63054")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0434")
 					(unit 1)
@@ -9666,7 +9666,7 @@
 			(uuid "d6b28526-aa07-4e40-b18f-c567c2a8646c")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0402")
 					(unit 1)
@@ -9782,7 +9782,7 @@
 			(uuid "98024fd7-17e6-4eb3-bf08-0f167e03cfb6")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C406")
 					(unit 1)
@@ -9874,7 +9874,7 @@
 			(uuid "cb2b4aac-9364-4490-b411-83eab0469461")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0423")
 					(unit 1)
@@ -9990,7 +9990,7 @@
 			(uuid "6d799cde-0c58-4615-b5ec-fc552911a569")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C422")
 					(unit 1)
@@ -10141,7 +10141,7 @@
 			(uuid "7d5bb207-45b3-4a00-b829-366296f9b9b3")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "U405")
 					(unit 4)
@@ -10255,7 +10255,7 @@
 			(uuid "7d64ece2-9906-4fcf-9421-7bffeacaee47")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R421")
 					(unit 1)
@@ -10369,7 +10369,7 @@
 			(uuid "d92ad02c-5990-4709-9715-f54faf0fa558")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R416")
 					(unit 1)
@@ -10485,7 +10485,7 @@
 			(uuid "42c0151c-4f65-4c0e-b3aa-b711e97cf537")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R402")
 					(unit 1)
@@ -10622,7 +10622,7 @@
 			(uuid "9b1e79de-37e9-4acc-895c-c15e05be237b")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "D402")
 					(unit 1)
@@ -10714,7 +10714,7 @@
 			(uuid "ead42ba3-5a22-468a-8c59-c7ed25fdddf4")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0433")
 					(unit 1)
@@ -10830,7 +10830,7 @@
 			(uuid "07295708-959d-46f7-bdf0-5d0b0ac2daf7")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R409")
 					(unit 1)
@@ -10922,7 +10922,7 @@
 			(uuid "70d3aed3-7451-4677-8403-f9f5603daf12")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0426")
 					(unit 1)
@@ -11014,7 +11014,7 @@
 			(uuid "85b73b59-5a67-492c-affe-84fed0d8175c")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0404")
 					(unit 1)
@@ -11127,7 +11127,7 @@
 			(uuid "7d806104-5583-4c9a-8f6e-775ee7df1f86")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R401")
 					(unit 1)
@@ -11264,7 +11264,7 @@
 			(uuid "30fadabd-b1f7-4500-84c5-be3f40c75b7c")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "D401")
 					(unit 1)
@@ -11353,7 +11353,7 @@
 			(uuid "446a283c-3ad3-443c-a6cf-0c66030ef046")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0427")
 					(unit 1)
@@ -11511,7 +11511,7 @@
 			(uuid "b7ddd82a-64cb-4b69-936b-eac1ee7f0b35")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "U404")
 					(unit 1)
@@ -11603,7 +11603,7 @@
 			(uuid "fb6ca910-d1c9-495c-8ccd-55e8b88a163a")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0436")
 					(unit 1)
@@ -11716,7 +11716,7 @@
 			(uuid "579eeac5-a99a-4da3-ba27-b6b7e8b489e1")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R408")
 					(unit 1)
@@ -11844,7 +11844,7 @@
 			(uuid "0d49d683-a50c-4ebc-89f9-c42310139b14")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "D404")
 					(unit 2)
@@ -11960,7 +11960,7 @@
 			(uuid "b26c2e6b-2105-4470-aadb-df27c8339a45")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R412")
 					(unit 1)
@@ -12050,7 +12050,7 @@
 			(uuid "ab9fa62b-6333-47f6-8915-08e152e39a07")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0409")
 					(unit 1)
@@ -12142,7 +12142,7 @@
 			(uuid "7dc153a1-8762-4be8-aee3-9e136b0205b3")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0414")
 					(unit 1)
@@ -12256,7 +12256,7 @@
 			(uuid "792977a1-08e6-4c8f-a142-26522c4c7b89")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R403")
 					(unit 1)
@@ -12371,7 +12371,7 @@
 			(uuid "1499f897-e489-4877-b5cf-91d5de85f870")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R406")
 					(unit 1)
@@ -12463,7 +12463,7 @@
 			(uuid "c2f9d480-e338-4d35-ac74-de9b8dd56612")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0424")
 					(unit 1)
@@ -12615,7 +12615,7 @@
 			(uuid "7d5bb207-45b3-4a00-b829-366296f9b9b4")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "U405")
 					(unit 1)
@@ -12704,7 +12704,7 @@
 			(uuid "85f91e49-ef7a-4b9d-9401-f52ef2e2bf5f")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0442")
 					(unit 1)
@@ -12793,7 +12793,7 @@
 			(uuid "f5d51c48-838f-4d30-b465-63f3a63c2cb5")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0440")
 					(unit 1)
@@ -12909,7 +12909,7 @@
 			(uuid "1851c03a-7b9e-4526-a4d7-573ab349c66e")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C405")
 					(unit 1)
@@ -13023,7 +13023,7 @@
 			(uuid "436f12c2-7e54-42d5-a08d-fcc66ce94b9d")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R420")
 					(unit 1)
@@ -13173,7 +13173,7 @@
 			(uuid "500e45be-73e0-41a8-bbb3-35d925a6b802")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "U405")
 					(unit 5)
@@ -13262,7 +13262,7 @@
 			(uuid "a04893e7-dc38-4c65-af4a-89b89414a692")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0403")
 					(unit 1)
@@ -13354,7 +13354,7 @@
 			(uuid "8103719c-8ea7-40d3-b4d7-6d60883f8d69")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0428")
 					(unit 1)
@@ -13470,7 +13470,7 @@
 			(uuid "e18e1fc0-ea43-46df-b700-f6e84bd0a891")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C408")
 					(unit 1)
@@ -13562,7 +13562,7 @@
 			(uuid "3245a543-49af-4ffd-b704-4c7c4fae5ae2")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0407")
 					(unit 1)
@@ -13654,7 +13654,7 @@
 			(uuid "8dccb663-9091-49d9-802f-293a6bd16523")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0420")
 					(unit 1)
@@ -13770,7 +13770,7 @@
 			(uuid "d96fecbb-4bb2-4f64-b057-cbf9912a1055")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C403")
 					(unit 1)
@@ -13884,7 +13884,7 @@
 			(uuid "d13d721d-4a83-4189-9b49-3327b8c670ef")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R418")
 					(unit 1)
@@ -14000,7 +14000,7 @@
 			(uuid "ecd19116-4cc0-484a-bd07-a3a5903f5378")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C419")
 					(unit 1)
@@ -14092,7 +14092,7 @@
 			(uuid "d2606a0d-5762-492f-8666-92dc09a85fe1")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0418")
 					(unit 1)
@@ -14216,7 +14216,7 @@
 			(uuid "343325f6-b1d6-48bd-a410-97c27daa321f")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "U401")
 					(unit 1)
@@ -14332,7 +14332,7 @@
 			(uuid "bdc6eeef-5b22-4abf-9ec9-95b26810239e")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C414")
 					(unit 1)
@@ -14448,7 +14448,7 @@
 			(uuid "c0ebb339-b7a7-4cd9-8c9a-85e05637f733")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C416")
 					(unit 1)
@@ -14599,7 +14599,7 @@
 			(uuid "7d5bb207-45b3-4a00-b829-366296f9b9b6")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "U405")
 					(unit 2)
@@ -14689,7 +14689,7 @@
 			(uuid "5e1e9109-f917-4149-b1fb-34afd814fe80")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0408")
 					(unit 1)
@@ -14781,7 +14781,7 @@
 			(uuid "9a7a9337-3fb7-4218-b8fd-8a4ed6bbc701")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0413")
 					(unit 1)
@@ -14919,7 +14919,7 @@
 			(uuid "ca1ec78a-18ca-449b-b02c-d2e3620a7b09")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "K401")
 					(unit 1)
@@ -15047,7 +15047,7 @@
 			(uuid "0d49d683-a50c-4ebc-89f9-c42310139b15")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "D404")
 					(unit 1)
@@ -15199,7 +15199,7 @@
 			(uuid "7d5bb207-45b3-4a00-b829-366296f9b9af")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "U405")
 					(unit 3)
@@ -15291,7 +15291,7 @@
 			(uuid "c7b80a43-0d90-4618-9bf2-b554f05522f4")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0416")
 					(unit 1)
@@ -15381,7 +15381,7 @@
 			(uuid "0712f38e-f57c-4352-be58-4a012804900a")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0405")
 					(unit 1)
@@ -15496,7 +15496,7 @@
 			(uuid "a2951baf-ab54-4000-b2f6-6aee7761688a")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "D405")
 					(unit 1)
@@ -15588,7 +15588,7 @@
 			(uuid "bd271cdd-e2a8-4d63-976c-048e2898c7c8")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0425")
 					(unit 1)
@@ -15677,7 +15677,7 @@
 			(uuid "aefe89e1-2f8f-46b9-adf1-d5fa8d4cce18")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0422")
 					(unit 1)
@@ -15793,7 +15793,7 @@
 			(uuid "382e7ee6-939b-4a64-b468-ec010768d7ee")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C421")
 					(unit 1)
@@ -15883,7 +15883,7 @@
 			(uuid "57e8360b-8499-439f-a49f-e4f860abf36f")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0415")
 					(unit 1)
@@ -15975,7 +15975,7 @@
 			(uuid "c76206a8-3e0b-4902-bab7-5f9a98ab713b")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0417")
 					(unit 1)
@@ -16088,7 +16088,7 @@
 			(uuid "77468766-db48-469c-b24e-c82cb840d763")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "TP401")
 					(unit 1)
@@ -16212,7 +16212,7 @@
 			(uuid "7b470daf-0f1e-45ea-820b-c7e5bdff5248")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "U403")
 					(unit 1)
@@ -16328,7 +16328,7 @@
 			(uuid "077ce4e4-da18-4fcc-8c9d-efc5b01f8b23")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R411")
 					(unit 1)
@@ -16443,7 +16443,7 @@
 			(uuid "cec070ce-7805-4358-adfd-f0b2e3dd982d")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C402")
 					(unit 1)
@@ -16559,7 +16559,7 @@
 			(uuid "a90b9bb9-a88f-4f5c-87cb-b09410e0b74d")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C409")
 					(unit 1)
@@ -16673,7 +16673,7 @@
 			(uuid "a2ad3baa-5f4c-4820-87cc-cae2f2c47d01")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R422")
 					(unit 1)
@@ -16788,7 +16788,7 @@
 			(uuid "200213cb-ce76-4958-a3c5-3402613e9a22")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "D406")
 					(unit 1)
@@ -16909,7 +16909,7 @@
 			(uuid "7d28962a-fecc-4eb1-9bee-822d958e7cce")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "Q401")
 					(unit 1)
@@ -17001,7 +17001,7 @@
 			(uuid "07c89f5f-d0d3-4db7-89e0-642428941e5f")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0421")
 					(unit 1)
@@ -17093,7 +17093,7 @@
 			(uuid "96906e50-3d73-4a10-99b6-ff5c07047713")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0429")
 					(unit 1)
@@ -17210,7 +17210,7 @@
 			(uuid "8f235652-a9dc-4b1c-869e-b8c4259a24f2")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "J401")
 					(unit 1)
@@ -17324,7 +17324,7 @@
 			(uuid "05d9bce8-676a-425e-9008-f4a841652e11")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R407")
 					(unit 1)
@@ -17438,7 +17438,7 @@
 			(uuid "4bed2208-075f-4607-977c-6ad22a40ede9")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R415")
 					(unit 1)
@@ -17530,7 +17530,7 @@
 			(uuid "f69120e8-71d4-4a88-bcf0-fa2522a76620")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0437")
 					(unit 1)
@@ -17652,7 +17652,7 @@
 			(uuid "396f7407-f332-40a7-a759-66f4d2b0d87f")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "Q402")
 					(unit 1)
@@ -17767,7 +17767,7 @@
 			(uuid "d9f741c8-a77e-4f1b-96dd-9873d848dcdc")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C412")
 					(unit 1)
@@ -17859,7 +17859,7 @@
 			(uuid "5f6a16b2-d38b-42eb-90a5-14a505d3170f")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0430")
 					(unit 1)
@@ -17975,7 +17975,7 @@
 			(uuid "d299247f-0859-4963-bbd5-531207846f00")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C407")
 					(unit 1)
@@ -18067,7 +18067,7 @@
 			(uuid "4638c27b-8773-477b-896d-5fec04e92649")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0432")
 					(unit 1)
@@ -18181,7 +18181,7 @@
 			(uuid "39409068-dd13-4489-8e78-60e35eb16625")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R419")
 					(unit 1)
@@ -18297,7 +18297,7 @@
 			(uuid "167e66bf-072b-452f-a6ed-4410d99b3077")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C417")
 					(unit 1)
@@ -18389,7 +18389,7 @@
 			(uuid "7d516438-6a5f-4223-94d6-fe42e2f51c40")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0406")
 					(unit 1)
@@ -18526,7 +18526,7 @@
 			(uuid "858ae732-d78e-4250-8893-3e2f0f01b78f")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "K402")
 					(unit 1)
@@ -18642,7 +18642,7 @@
 			(uuid "8d0be831-e8e1-4516-b7cc-322684c50586")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C413")
 					(unit 1)
@@ -18731,7 +18731,7 @@
 			(uuid "5b65c471-2521-4a12-987e-b43c5c9b8c48")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0438")
 					(unit 1)
@@ -18823,7 +18823,7 @@
 			(uuid "3ad8bc3b-9e8e-4c33-b547-58c538d283c2")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0411")
 					(unit 1)
@@ -18915,7 +18915,7 @@
 			(uuid "d4ba22cb-33c0-497f-914b-8fa86e19eff3")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0412")
 					(unit 1)
@@ -19031,7 +19031,7 @@
 			(uuid "e6679318-7e36-4e3e-ac59-9298637673b6")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "R405")
 					(unit 1)
@@ -19123,7 +19123,7 @@
 			(uuid "c5f076f5-2f59-4cae-8d9c-c1f99d2c6a69")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0419")
 					(unit 1)
@@ -19212,7 +19212,7 @@
 			(uuid "a094182a-0e5b-49ac-b65d-95c18ceeb74d")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0441")
 					(unit 1)
@@ -19370,7 +19370,7 @@
 			(uuid "d70c4ce3-c107-4aa6-956e-be6cc0f78d70")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "U402")
 					(unit 1)
@@ -19486,7 +19486,7 @@
 			(uuid "91d1fe3c-9de5-477d-bfb7-18cb3f42d4b7")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C410")
 					(unit 1)
@@ -19602,7 +19602,7 @@
 			(uuid "1e518085-649f-4237-adfd-01453d9a729c")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "C404")
 					(unit 1)
@@ -19694,7 +19694,7 @@
 			(uuid "0a1de1e1-a9d6-404a-95bd-b38e4dd68b19")
 		)
 		(instances
-			(project "OscilliscopeMaxxing"
+			(project "Oscilloscope"
 				(path "/9015e75e-7b81-4502-a796-3adf765b4ff6/5bc3adf1-8d7c-4ef0-8a88-171b1cf37e7b"
 					(reference "#PWR0431")
 					(unit 1)
