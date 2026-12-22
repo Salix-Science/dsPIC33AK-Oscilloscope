@@ -29,17 +29,17 @@ These are what the design aims for. Measured results are not published yet.
 
 ## Files
 
-Everything is in [`OscilliscopeMaxxing/`](OscilliscopeMaxxing).
+Everything is in [`Oscilloscope/`](Oscilloscope).
 
 | File | What it is |
 | --- | --- |
-| [`OscilliscopeMaxxing.pdf`](OscilliscopeMaxxing/OscilliscopeMaxxing.pdf) | All 7 schematic pages. Start here if you don't have KiCad |
-| `OscilliscopeMaxxing.kicad_pro` | The project. Open this one in KiCad |
-| `OscilliscopeMaxxing.kicad_sch` | Top page, connecting the sheets below |
+| [`Oscilloscope.pdf`](Oscilloscope/Oscilloscope.pdf) | All 7 schematic pages. Start here if you don't have KiCad |
+| `Oscilloscope.kicad_pro` | The project. Open this one in KiCad |
+| `Oscilloscope.kicad_sch` | Top page, connecting the sheets below |
 | `frontend.kicad_sch` | One input channel, used four times |
 | `Power.kicad_sch` | Power supply |
 | `dsPIC33AK.kicad_sch` | dsPIC33, ESP32-S3 and display connections |
-| `OscilliscopeMaxxing.kicad_pcb` | Board layout |
-| [`OscilliscopeMaxxing.csv`](OscilliscopeMaxxing/OscilliscopeMaxxing.csv) | Parts list |
+| `Oscilloscope.kicad_pcb` | Board layout |
+| [`Oscilloscope.csv`](Oscilloscope/Oscilloscope.csv) | Parts list |
 
 Made with KiCad 10, so older versions can't open it. A few parts use a personal footprint library called `Created`, which is not included. The board file keeps its own copies, so the layout still opens.

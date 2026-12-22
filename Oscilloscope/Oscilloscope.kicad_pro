@@ -511,7 +511,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "OscilliscopeMaxxing.kicad_pro",
+    "filename": "Oscilloscope.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -708,7 +708,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "OscilliscopeMaxxing.kicad_sch",
+        "filename": "Oscilloscope.kicad_sch",
         "name": "Root",
         "uuid": "9015e75e-7b81-4502-a796-3adf765b4ff6"
       }
